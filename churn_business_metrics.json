@@ -1,0 +1,5 @@
+{
+    "model_type": "RandomForestClassifier",
+    "roc_auc_score": 0.8224301841948901,
+    "test_samples_evaluated": 1409
+}
